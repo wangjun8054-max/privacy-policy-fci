@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>隐私政策 · 金融罪案调查</title>
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<style>
+body{max-width:780px;margin:40px auto;padding:0 20px;font-family:-apple-system,"PingFang SC",sans-serif;line-height:1.7;color:#222}
+h1,h2,h3{color:#1a1a1a}
+h1{border-bottom:2px solid #ddd;padding-bottom:10px}
+a{color:#0066cc}
+</style>
+</head>
+<body>
+<div id="content">加载中...</div>
+<script>
+fetch('index.md').then(r=>r.text()).then(t=>{document.getElementById('content').innerHTML=marked.parse(t)});
+</script>
+</body>
+</html>
